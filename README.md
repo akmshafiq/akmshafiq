@@ -8,7 +8,7 @@
 
 </div>
 
-## About
+## Portfolio Website\n\nA modern, responsive portfolio showcasing my software engineering and AI/ML work.\n\n- [View portfolio source](./portfolio/)\n- [Open portfolio site](https://akmshafiq.github.io/akmshafiq/portfolio/) *(available after enabling GitHub Pages)*\n\n## About
 
 I'm a Computer Science and Engineering student at **American International University-Bangladesh (AIUB)**, interested in building useful software and exploring how data and machine learning can solve real-world problems.
 
