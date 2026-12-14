@@ -10,11 +10,11 @@
 
 ## Portfolio Website\n\nA modern, responsive portfolio showcasing my software engineering and AI/ML work.\n\n- [View portfolio source](./portfolio/)\n- [Open portfolio site](https://akmshafiq.github.io/akmshafiq/portfolio/) *(available after enabling GitHub Pages)*\n\n## About
 
-I'm a Computer Science and Engineering student at **American International University-Bangladesh (AIUB)**, interested in building useful software and exploring how data and machine learning can solve real-world problems.
+I'm a Software & QA Engineer with a B.Sc. in Computer Science and Engineering from **American International University-Bangladesh (AIUB)**. I build practical software and validate reliable applications through structured QA and automation.
 
-- Building projects across software and web development.
-- Exploring machine learning, deep learning, and data science.
-- Interested in software quality assurance and reliable applications.
+- Experienced in Selenium-based browser automation and end-to-end testing.
+- Skilled in SQL data validation, defect verification, and test documentation.
+- Building across React, TypeScript, Python, C#, .NET, and REST APIs.
 - Continuously learning through research and hands-on development.
 
 ## Focus Areas
