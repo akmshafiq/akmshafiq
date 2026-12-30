@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0f172a,50:1d4ed8,100:06b6d4&text=A.K.M.%20Shafiq&fontColor=ffffff&fontSize=58&fontAlignY=45&desc=Software%20Engineering%20%7C%20AI%20%26%20Machine%20Learning&descAlignY=65&descSize=17" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0f172a,50:1d4ed8,100:06b6d4&text=A.K.M.%20Shafiq&fontColor=ffffff&fontSize=58&fontAlignY=45&desc=Software%20%26%20QA%20Engineering%20%7C%20AI%20%26%20Machine%20Learning&descAlignY=65&descSize=17" width="100%" />
 
 <a href="https://github.com/akmshafiq"><img src="https://img.shields.io/badge/GitHub-akmshafiq-111827?style=flat&logo=github" /></a>
 <a href="mailto:akmshafiq7@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-0f766e?style=flat&logo=gmail&logoColor=white" /></a>
@@ -8,7 +8,14 @@
 
 </div>
 
-## Portfolio Website\n\nA modern, responsive portfolio showcasing my software engineering and AI/ML work.\n\n- [View portfolio source](./portfolio/)\n- [Open portfolio site](https://akmshafiq.github.io/akmshafiq/portfolio/) *(available after enabling GitHub Pages)*\n\n## About
+## Portfolio Website
+
+A modern, responsive portfolio showcasing my software engineering, quality assurance, and AI/ML work.
+
+- [View portfolio source](./portfolio/)
+- [Open portfolio site](https://akmshafiq.github.io/shafiq-dev-portfolio/)
+
+## About
 
 I'm a Software & QA Engineer with a B.Sc. in Computer Science and Engineering from **American International University-Bangladesh (AIUB)**. I build practical software and validate reliable applications through structured QA and automation.
 
